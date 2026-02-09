@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pkl
+
+# ML data (do not upload datasets)
+ml/data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Android
+.gradle/
+local.properties
+build/
+*.apk
+
+# OS
+.DS_Store
+Thumbs.db
