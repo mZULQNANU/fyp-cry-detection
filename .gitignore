@@ -1,20 +1,58 @@
+# ===================================================================
 # Python
+# ===================================================================
 __pycache__/
 *.pyc
-*.pkl
-
-# ML data (do not upload datasets)
-ml/data/
-
-# Jupyter
 .ipynb_checkpoints/
 
-# Android
-.gradle/
-local.properties
-build/
-*.apk
+# ===================================================================
+# Large generated feature arrays — regenerate with train_cnn.py
+# ===================================================================
+X.npy
+y.npy
 
-# OS
+# ===================================================================
+# Trained model binaries — large and regenerable.
+# Remove these two lines if you WANT the trained model committed.
+# ===================================================================
+danger_model.h5
+danger_model.keras
+audio_model.tflite
+audio_model_mobile.tflite
+
+# ===================================================================
+# Test/scratch audio files generated during debugging
+# ===================================================================
+*.wav
+*.avi
+
+# ===================================================================
+# Runtime-generated logs and captured evidence
+# ===================================================================
+evidence_log.json
+recordings/
+calibration_samples/
+calibration_samples.rar
+
+# ===================================================================
+# Training dataset — kept local only, not committed to GitHub
+# ===================================================================
+data/
+
+# ===================================================================
+# OS junk
+# ===================================================================
 .DS_Store
 Thumbs.db
+
+# ===================================================================
+# Keep these placeholder/empty files out too
+# ===================================================================
+/0.15
+/50
+/CONSECUTIVE
+/CONSECUTIVE_REQUIRED
+/prediction_threshold
+/python
+/Show
+/THRESHOLD
